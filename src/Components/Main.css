@@ -1,0 +1,316 @@
+a {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  border-bottom: 2px solid white;
+  color: white;
+}
+.linkEle {
+  display: inline-block;
+  margin-right: 5vw;
+}
+.bi-play-circle:hover {
+  color: yellow;
+}
+.line {
+  background-color: rgb(234, 199, 3);
+  width: 6px;
+  height: 50px;
+  color: rgb(234, 199, 3);
+  border-radius: 5px;
+  display: inline-block;
+}
+.card {
+  display: inline-block;
+}
+h3 i:hover{
+  color: rgb(234, 199, 3) ;
+}
+
+/* IMDb-style top navbar */
+.imdb-topbar {
+  color: #fff;
+}
+
+.imdb-topbar a.imdb-topbar-link {
+  border-bottom: 0;
+}
+
+.imdb-topbar a:hover {
+  border-bottom: 0 !important;
+  color: inherit;
+}
+
+.imdb-topbar-bar {
+  padding-top: 12px;
+  padding-bottom: 10px;
+}
+
+.imdb-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.imdb-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.imdb-logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.imdb-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.imdb-nav-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-radius: 6px;
+  padding: 9px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1;
+}
+
+.imdb-nav-btn:hover,
+.imdb-nav-btn:focus-visible {
+  color: rgb(234, 199, 3);
+  background: rgba(234, 199, 3, 0.1);
+  border-color: rgba(234, 199, 3, 0.6);
+  outline: none;
+}
+
+.imdb-topbar-search {
+  flex: 1 1 420px;
+  min-width: 260px;
+}
+
+.imdb-search-form .input-group {
+  width: 100%;
+}
+
+.imdb-search-cat {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-right: 0;
+}
+
+.imdb-search-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.imdb-search-input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.imdb-search-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #111;
+  width: 46px;
+}
+
+.imdb-search-btn:hover,
+.imdb-search-btn:focus-visible {
+  border-color: rgba(234, 199, 3, 0.7);
+  box-shadow: 0 0 0 3px rgba(234, 199, 3, 0.15);
+  outline: none;
+}
+
+.imdb-topbar-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.imdb-pro-logo {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+.imdb-lang-dropdown {
+  display: inline-flex;
+}
+
+.imdb-lang-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-radius: 6px;
+  padding: 9px 12px;
+  min-width: 64px;
+}
+
+.imdb-lang-btn:hover,
+.imdb-lang-btn:focus-visible {
+  color: rgb(234, 199, 3);
+  background: rgba(234, 199, 3, 0.1);
+  border-color: rgba(234, 199, 3, 0.6);
+  outline: none;
+}
+
+.imdb-lang-menu {
+  background: rgb(29, 28, 28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 6px;
+}
+
+.imdb-lang-menu .dropdown-item {
+  color: #fff;
+  border-radius: 6px;
+}
+
+.imdb-lang-menu .dropdown-item:hover {
+  background: rgba(234, 199, 3, 0.12);
+  color: rgb(234, 199, 3);
+}
+
+.imdb-lang-menu .dropdown-item.active {
+  background: rgba(234, 199, 3, 0.18);
+  color: rgb(234, 199, 3);
+}
+
+@media (max-width: 992px) {
+  .imdb-topbar-search {
+    flex: 1 1 100%;
+    order: 3;
+  }
+  .imdb-topbar-right {
+    order: 4;
+    flex: 1 1 auto;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 576px) {
+  .imdb-nav-btn-text {
+    display: none;
+  }
+  .imdb-nav-btn {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* IMDb-style hero carousel */
+.imdb-hero-carousel {
+  position: relative;
+}
+
+.imdb-hero-carousel .carousel-indicators {
+  margin-bottom: 14px;
+}
+
+.imdb-hero-carousel .carousel-indicators button {
+  background-color: rgba(255, 255, 255, 0.35);
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 0;
+}
+
+.imdb-hero-carousel .carousel-indicators .active {
+  background-color: rgb(234, 199, 3);
+}
+
+.imdb-hero-image {
+  height: min(55vh, 420px);
+  object-fit: cover;
+}
+
+.imdb-hero-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18%;
+  padding: 0 6vw;
+  display: flex;
+  align-items: center;
+}
+
+.imdb-hero-caption::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.55) 50%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.imdb-hero-caption-inner {
+  position: relative;
+  max-width: 760px;
+  padding: 16px 18px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+
+.imdb-hero-caption-inner h3 {
+  font-size: clamp(18px, 2.2vw, 32px);
+  margin-bottom: 8px;
+}
+
+.imdb-hero-caption-inner .text-secondary {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.imdb-hero-carousel .carousel-control-prev,
+.imdb-hero-carousel .carousel-control-next {
+  width: 10%;
+  opacity: 1;
+}
+
+.imdb-hero-carousel .carousel-control-prev-icon,
+.imdb-hero-carousel .carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.35);
+  border-radius: 999px;
+  padding: 18px;
+}
+
+@media (max-width: 992px) {
+  .imdb-hero-caption {
+    bottom: 12%;
+  }
+}
+
+@media (max-width: 576px) {
+  .imdb-hero-image {
+    height: 42vh;
+  }
+
+  .imdb-hero-caption {
+    bottom: 8%;
+    padding: 0 14px;
+  }
+
+  .imdb-hero-caption-inner {
+    padding: 14px 14px;
+    border-radius: 12px;
+  }
+}
+
